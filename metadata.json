@@ -1,0 +1,6 @@
+{
+  "name": "RakshaPath",
+  "description": "An editorial handbook and interactive eligibility finder for Indian defence services, officer academies, and career pathways after Class 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
